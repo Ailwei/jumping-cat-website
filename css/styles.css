@@ -76,7 +76,10 @@ a {
 }
 
 .brand-icon {
-    font-size: 30px;
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+    border-radius: 8px;
 }
 
 .nav-links {
@@ -239,7 +242,9 @@ a {
 }
 
 .hero-cat {
-    font-size: 160px;
+    width: 390px;
+    height: 390px;
+    object-fit: contain;
     filter: drop-shadow(0 15px 10px rgba(0,0,0,0.2));
 }
 
@@ -343,8 +348,14 @@ a {
 
 .challenge-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 22px;
+}
+
+@media (max-width: 900px) {
+    .challenge-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 .challenge-card {
@@ -591,7 +602,8 @@ a {
     }
 
     .hero-cat {
-        font-size: 115px;
+        width: 300px;
+        height: 300px;
     }
 
     .label-one {
